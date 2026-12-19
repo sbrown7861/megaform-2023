@@ -83,7 +83,9 @@ img {
   background: var(--ink);
   color: #fff;
   padding: 18px 22px;
-  min-width: 180px;
+}
+a.mobile-link {
+  display: none;
 }
 .menu {
   display: none;
@@ -113,7 +115,8 @@ img {
 .hero-shade {
   position: absolute;
   inset: 0;
-  background: linear-gradient(
+  background:
+    linear-gradient(
       90deg,
       rgba(4, 8, 14, 0.73) 0%,
       rgba(4, 8, 14, 0.23) 55%,
@@ -160,7 +163,6 @@ h1 em {
 }
 .btn {
   padding: 20px 24px;
-  min-width: 220px;
 }
 .btn.white {
   background: #fff;
@@ -510,7 +512,8 @@ footer > div > a {
   .nav-cta {
     display: none;
   }
-  .menu {
+  .menu,
+  a.mobile-link {
     display: block;
   }
   .nav.open nav {
