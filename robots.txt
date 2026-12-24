@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+Sitemap: https://www.megaformeugene.com/sitemap.xml
+
